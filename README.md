@@ -59,6 +59,13 @@ Suggestions and contributions are welcome.
 * [KindleUnpack](https://github.com/kevinhendricks/KindleUnpack) - An app to unpack Amazon / Kindlegen generated ebooks.
 * [Kindle Clippings Cleaner](https://github.com/flawnn/KindleClippingsCleaner) - Remove duplicated entries from your clippings.txt for usage in third-party services like Readwise
 
+<details>
+<summary>Tools hosted on external websites are folded.</summary>
+
+* [EPUBtoPDF.net](https://epubtopdf.net/) - Free converters that run in the browser, so books are not uploaded: EPUB to PDF, PDF to EPUB, MOBI to EPUB, AZW3 to EPUB and more. Handy for getting files into a format Send to Kindle accepts.
+
+</details>
+
 ## Resources
 * [KindleHelper](https://github.com/qq573011406/KindleHelper) - A Windows app to download Chinese web fiction.
 * [Kindle_download_helper](https://github.com/yihong0618/Kindle_download_helper/issues) - A tool to download books from Amazon.
