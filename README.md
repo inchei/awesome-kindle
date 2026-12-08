@@ -51,6 +51,7 @@ Suggestions and contributions are welcome.
 * [DuoText](https://duotext.io/parallel-text-kindle/) - Turns an EPUB, PDF or Word file into a bilingual (parallel-text) book, with a machine translation beside or under every paragraph, as EPUB, AZW3, MOBI or PDF for Kindle and Kobo. Also a free library of graded bilingual short stories in 14 languages. 50 pages free, then from $5 a month.
 * [Web to EPUB](https://webpagetoepub.com) - Turns a web article into a clean EPUB (no ads or menus; images and a cover kept) to read on a Kindle via Send-to-Kindle or on another e-reader. Several pages can go into one book. Free, no account. The page is fetched by the site's server, so pages behind a login or paywall may not convert.
 * [TofuToon PDF to EPUB](https://tofutoon.com/tools/pdf-to-epub) - Turns a text PDF into a reflowable EPUB with real chapters you can rename before saving, ready for Send to Kindle. Runs in the browser; the file is never uploaded. Free, no account. Scanned PDFs are not supported.
+* [Fireside Folio](https://firesidefolio.com/guides/free-books-comics-and-news-for-kindle) - A free web app that sends public-domain books, comics rebuilt one page per screen, classic magazines and write-on puzzle books for the Scribe to any Kindle through Send to Kindle, plus a morning EPUB edition of the blogs you pick.
 
 </details>
 
