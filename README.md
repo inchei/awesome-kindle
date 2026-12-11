@@ -16,6 +16,7 @@ Suggestions and contributions are welcome.
 * [kindle2notion](https://github.com/paperboi/kindle2notion) - A program to copy all your Kindle highlights and notes to a page in Notion.
 * [Kindle Highlights Exporter](https://xueboyang1985.github.io/kindle-exporter/) - A browser-based tool to export Kindle highlights to Markdown, CSV, or JSON. 100% local, no upload required.
 * [marginalia](https://github.com/VforVitorio/marginalia) - Turn handwritten Kindle Scribe notebooks (PDF) into Obsidian Markdown via local (Qwen3-VL/Ollama) or cloud OCR, with a side-by-side review step. Mirrors your Scribe folder structure.
+* [Subraya](https://github.com/Dio77799/subraya) - An offline Android app that imports your `My Clippings.txt` (and KOReader, Markdown or CSV) and brings back a few highlights a day with FSRS spaced repetition. No account and no internet permission.
 
 <details>
 <summary>Tools hosted on external websites are folded.</summary>
