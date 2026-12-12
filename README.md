@@ -4,6 +4,7 @@ A collection for awesome reposities that helps with Amazon Kindle.
 Suggestions and contributions are welcome.
 
 ## Software
+* [Aloud](https://github.com/nour-am/aloud) - A standalone audiobook player for jailbroken Kindles, with DRM-free M4B/MP3 playback, Bluetooth audio, chapter navigation, speed control, a sleep timer and background listening while reading.
 * [Koreader](https://github.com/koreader/koreader) - An ebook reader app running on kindle.
   * [KindlePdfViewer](https://github.com/koreader/kindlepdfviewer) - A PDF viewer on Koreader.
 * [PageDrop](https://github.com/spandan-kumar/PageDrop) - Android app that sends books over Wi-Fi to jailbroken Kindles running KOReader.
@@ -50,7 +51,8 @@ Suggestions and contributions are welcome.
 * [DuoText](https://duotext.io/parallel-text-kindle/) - Turns an EPUB, PDF or Word file into a bilingual (parallel-text) book, with a machine translation beside or under every paragraph, as EPUB, AZW3, MOBI or PDF for Kindle and Kobo. Also a free library of graded bilingual short stories in 14 languages. 50 pages free, then from $5 a month.
 * [Web to EPUB](https://webpagetoepub.com) - Turns a web article into a clean EPUB (no ads or menus; images and a cover kept) to read on a Kindle via Send-to-Kindle or on another e-reader. Several pages can go into one book. Free, no account. The page is fetched by the site's server, so pages behind a login or paywall may not convert.
 * [TofuToon PDF to EPUB](https://tofutoon.com/tools/pdf-to-epub) - Turns a text PDF into a reflowable EPUB with real chapters you can rename before saving, ready for Send to Kindle. Runs in the browser; the file is never uploaded. Free, no account. Scanned PDFs are not supported.
-* [pdf2epub](https://epub.ftak.net/) - Turns a PDF book, scans included (OCR), into a reflowable EPUB for Kindle. It joins printed lines back into paragraphs, drops running heads and page numbers, and builds a clickable table of contents. Runs in the browser, no account; free up to 150 pages, longer books $5.
+* [ftak EPUB](https://epub.ftak.net/) - Turns a PDF book, scans included (OCR), into a reflowable EPUB for Kindle. It joins printed lines back into paragraphs, drops running heads and page numbers, and builds a clickable table of contents. Converted on its server; the PDF is not kept. Text PDFs free up to 2,000 pages, no account; scans: first 20 pages free, a whole book $3-5.
+* [Fireside Folio](https://firesidefolio.com/guides/free-books-comics-and-news-for-kindle) - A free web app that sends public-domain books, comics rebuilt one page per screen, classic magazines and write-on puzzle books for the Scribe to any Kindle through Send to Kindle, plus a morning EPUB edition of the blogs you pick.
 
 </details>
 
@@ -70,12 +72,13 @@ Suggestions and contributions are welcome.
 * [Kindle Side Card](https://github.com/perduewu-ops/kindle-side-card) - A local-first KUAL side display for dashboards and desktop status.
 * [KindleHub Device Pack](https://github.com/arancool3000/kindlehub-device-pack) - MIT-licensed KUAL extension that makes the stock browser fullscreen on a jailbroken Kindle, with power-button gestures, cover-only sleep and 229 redrawn UI icons.
 * [Inkwell](https://github.com/pragyaangaur/Inkwell) - An Alpine Linux userspace for the jailbroken Kindle Paperwhite 3 that runs on Amazon's kernel, with its own home screen, an offline chatbot that runs SmolLM2 through llama.cpp, Doom, the first version of Minecraft, a browser, notes, a sketchpad and SSH over USB.
+* [Marky Sleep Screen](https://github.com/maurice-weissenboeck/ereader-sleep-screen) - Turns a picture into a screensaver PNG in the exact pixel size of your Kindle, in the browser or from the command line.
 
 <details>
 <summary>Tools hosted on external websites are folded.</summary>
  
 * [KindleHub](https://kindlehub.pro) - Free web page that turns a Kindle's stock browser into a home screen with 100+ e-ink games, 70,000 Project Gutenberg books, notes and other apps. No jailbreak, just bookmark the URL.
-* [co.build Kindle mods](https://co.build/devices/kindle) - Open-source Kindle mods and tools, with owner reports by model and firmware.
+* [cobuild.sh Kindle mods](https://cobuild.sh/devices/kindle) - Open-source Kindle mods and tools, with owner reports by model and firmware.
 
 </details>
 
