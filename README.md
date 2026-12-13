@@ -52,6 +52,7 @@ Suggestions and contributions are welcome.
 * [Web to EPUB](https://webpagetoepub.com) - Turns a web article into a clean EPUB (no ads or menus; images and a cover kept) to read on a Kindle via Send-to-Kindle or on another e-reader. Several pages can go into one book. Free, no account. The page is fetched by the site's server, so pages behind a login or paywall may not convert.
 * [TofuToon PDF to EPUB](https://tofutoon.com/tools/pdf-to-epub) - Turns a text PDF into a reflowable EPUB with real chapters you can rename before saving, ready for Send to Kindle. Runs in the browser; the file is never uploaded. Free, no account. Scanned PDFs are not supported.
 * [Fireside Folio](https://firesidefolio.com/guides/free-books-comics-and-news-for-kindle) - A free web app that sends public-domain books, comics rebuilt one page per screen, classic magazines and write-on puzzle books for the Scribe to any Kindle through Send to Kindle, plus a morning EPUB edition of the blogs you pick.
+* [Newsstand](https://newsstand.email/?ref=awesome-kindle) - Turns the email newsletters you read (Substack, beehiiv, Ghost and others) into one EPUB that arrives on your Kindle each morning: a contents page, a chapter per issue, pictures sized for the screen, and a Mark as read link at the end of each chapter so finished issues drop out of the next book. Also KEPUB for Kobo and a feed for KOReader. Free to start; the full daily edition is $24 a year.
 
 </details>
 
