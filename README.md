@@ -78,6 +78,7 @@ Suggestions and contributions are welcome.
  
 * [KindleHub](https://kindlehub.pro) - Free web page that turns a Kindle's stock browser into a home screen with 100+ e-ink games, 70,000 Project Gutenberg books, notes and other apps. No jailbreak, just bookmark the URL.
 * [cobuild.sh Kindle mods](https://cobuild.sh/devices/kindle) - Open-source Kindle mods and tools, with owner reports by model and firmware.
+* [The PDF Planner templates](https://thepdfplanner.com/templates/kindle-scribe) - 16 free one-page PDF templates sized for the Kindle Scribe, with a guide to loading PDFs you can write on. The site also sells a linked planner.
 
 </details>
 
