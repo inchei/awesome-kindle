@@ -52,6 +52,7 @@ Suggestions and contributions are welcome.
 * [Web to EPUB](https://webpagetoepub.com) - Turns a web article into a clean EPUB (no ads or menus; images and a cover kept) to read on a Kindle via Send-to-Kindle or on another e-reader. Several pages can go into one book. Free, no account. The page is fetched by the site's server, so pages behind a login or paywall may not convert.
 * [TofuToon PDF to EPUB](https://tofutoon.com/tools/pdf-to-epub) - Turns a text PDF into a reflowable EPUB with real chapters you can rename before saving, ready for Send to Kindle. Runs in the browser; the file is never uploaded. Free, no account. Scanned PDFs are not supported.
 * [Fireside Folio](https://firesidefolio.com/guides/free-books-comics-and-news-for-kindle) - A free web app that sends public-domain books, comics rebuilt one page per screen, classic magazines and write-on puzzle books for the Scribe to any Kindle through Send to Kindle, plus a morning EPUB edition of the blogs you pick.
+* [BookCoversLab KDP Cover Creator](https://bookcoverslab.com/kdp-cover-creator) - A browser cover editor for Amazon KDP: builds a Kindle eBook front cover or a paperback/hardcover full wrap with spine width and bleed sized from page count and paper. Designing is free with one watermarked proof PDF; print-ready export is a one-time package from $19.99.
 
 </details>
 
