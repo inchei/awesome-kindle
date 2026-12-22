@@ -42,6 +42,7 @@ Suggestions and contributions are welcome.
 <details>
 <summary>Tools hosted on external websites are folded.</summary>
 
+* [Postbook](https://postbook.app) - Hosted app (iPhone, Mac, Android) and MCP server that turns web articles, X threads/bookmarks, Substack newsletters, and PDF/EPUB/Markdown/text files into Kindle books with covers.
 * [RSS to Kindle](https://www.rsstokindle.com/) - A hosted service to subscribe to RSS and Substack feeds and get the full articles delivered to your Kindle as a daily EPUB digest. Free for up to five articles a day.
 * [TabToBook](https://chromewebstore.google.com/detail/tabtobook-save-articles-a/bknppdmpbnakclfjimaldnmamncmmhhn) - A Chrome extension that turns the web article in your current tab into a clean EPUB 3 (Readability text, table of contents, e-ink-safe images, editable title), built on your device with no account, then opens Amazon's Send to Kindle page to deliver it. Also works for Kobo and other EPUB readers. Free.
 * [Briefing Service — Morning Paper](https://briefing-service.wholemind.workers.dev/paper) - Hourly LLM-ranked news (AI, markets, sports, world) typeset as a multi-page PDF and delivered each morning by Send-to-Kindle or to reMarkable. Free PDF at `/v1/briefings/ai/paper.pdf`; delivery is $9/month.
@@ -57,6 +58,7 @@ Suggestions and contributions are welcome.
 
 ### Others
 * [KindleUnpack](https://github.com/kevinhendricks/KindleUnpack) - An app to unpack Amazon / Kindlegen generated ebooks.
+* [kindle-e999-study](https://github.com/sjoblom/kindle-e999-study) - CC0 14-file EPUB test kit measuring which defects trigger Send to Kindle E999 bounces vs. silent UTF-8/Windows-1252 garbling.
 * [Kindle Clippings Cleaner](https://github.com/flawnn/KindleClippingsCleaner) - Remove duplicated entries from your clippings.txt for usage in third-party services like Readwise
 
 ## Resources
