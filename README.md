@@ -58,6 +58,7 @@ Suggestions and contributions are welcome.
 ### Others
 * [KindleUnpack](https://github.com/kevinhendricks/KindleUnpack) - An app to unpack Amazon / Kindlegen generated ebooks.
 * [Kindle Clippings Cleaner](https://github.com/flawnn/KindleClippingsCleaner) - Remove duplicated entries from your clippings.txt for usage in third-party services like Readwise
+* [epubmend](https://github.com/gvdb-dev/epubmend) - A free macOS command line tool that finds and mends EPUB faults, including common causes of Send to Kindle refusals.
 
 ## Resources
 * [KindleHelper](https://github.com/qq573011406/KindleHelper) - A Windows app to download Chinese web fiction.
