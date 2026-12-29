@@ -42,6 +42,7 @@ Suggestions and contributions are welcome.
 <details>
 <summary>Tools hosted on external websites are folded.</summary>
 
+* [ArticleFerry](https://quietmooringsoftware.com/articleferry/) - A browser extension for desktop Firefox, Chrome and Edge that turns a web article into an EPUB 3 file in the browser, with an editable title and author, for sending through Send to Kindle. Saving single articles is free and needs no account.
 * [RSS to Kindle](https://www.rsstokindle.com/) - A hosted service to subscribe to RSS and Substack feeds and get the full articles delivered to your Kindle as a daily EPUB digest. Free for up to five articles a day.
 * [TabToBook](https://chromewebstore.google.com/detail/tabtobook-save-articles-a/bknppdmpbnakclfjimaldnmamncmmhhn) - A Chrome extension that turns the web article in your current tab into a clean EPUB 3 (Readability text, table of contents, e-ink-safe images, editable title), built on your device with no account, then opens Amazon's Send to Kindle page to deliver it. Also works for Kobo and other EPUB readers. Free.
 * [Briefing Service — Morning Paper](https://briefing-service.wholemind.workers.dev/paper) - Hourly LLM-ranked news (AI, markets, sports, world) typeset as a multi-page PDF and delivered each morning by Send-to-Kindle or to reMarkable. Free PDF at `/v1/briefings/ai/paper.pdf`; delivery is $9/month.
