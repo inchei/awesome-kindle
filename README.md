@@ -72,6 +72,7 @@ Suggestions and contributions are welcome.
 * [KindleHub Device Pack](https://github.com/arancool3000/kindlehub-device-pack) - MIT-licensed KUAL extension that makes the stock browser fullscreen on a jailbroken Kindle, with power-button gestures, cover-only sleep and 229 redrawn UI icons.
 * [Inkwell](https://github.com/pragyaangaur/Inkwell) - An Alpine Linux userspace for the jailbroken Kindle Paperwhite 3 that runs on Amazon's kernel, with its own home screen, an offline chatbot that runs SmolLM2 through llama.cpp, Doom, the first version of Minecraft, a browser, notes, a sketchpad and SSH over USB.
 * [Marky Sleep Screen](https://github.com/maurice-weissenboeck/ereader-sleep-screen) - Turns a picture into a screensaver PNG in the exact pixel size of your Kindle, in the browser or from the command line.
+* [Bookshelf Theme Creator](https://github.com/EzaelAdonai/bookshelf-theme-creator) - A Windows app for making and editing themes for KOReader's [Bookshelf](https://github.com/AndyHazz/bookshelf.koplugin) plugin from your own pictures, with a live preview of the shelf and sending to a jailbroken Kindle over Wi-Fi.
 
 <details>
 <summary>Tools hosted on external websites are folded.</summary>
